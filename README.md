@@ -10,6 +10,7 @@ I build implementation-first repositories: tested Python services, Terraform and
 - Platform automation: Python control-plane services, API adapters, deterministic drift checks, and diagnostics
 - Cloud migrations: cutover planning, rollback design, and staged delivery for production risk reduction
 - Security engineering: least-privilege patterns, request/secret redaction, bounded diagnostics, and CI security gates
+- Cloudflare Enterprise: read-only discovery, migration assessment, and edge security analysis in private portfolio work
 
 ## Featured Repositories
 
@@ -19,8 +20,10 @@ I build implementation-first repositories: tested Python services, Terraform and
   Secure MCP server exposing controlled infrastructure discovery and diagnostics for AI clients.
 - [production-cloud-network-platform](https://github.com/berkeleyo/production-cloud-network-platform)
   Terraform reference architecture for Azure hub-and-spoke networking with tests and CI validation.
-- [logicapp-holiday-flow](https://github.com/berkeleyo/logicapp-holiday-flow)
-  Event-driven workflow delivery with infrastructure configuration and operational documentation.
+- [azure-public-ip-migration](https://github.com/berkeleyo/azure-public-ip-migration)
+  PowerShell migration tooling for Basic-to-Standard Azure Public IP transition with dry-run safety and preflight checks.
+- [fortinet-azure-sdwan-ipsec](https://github.com/berkeleyo/fortinet-azure-sdwan-ipsec)
+  Fortinet SD-WAN/IPsec design and operations reference with validation scripts and CI linting.
 - [unifi-controller-cloud-migration](https://github.com/berkeleyo/unifi-controller-cloud-migration)
   Migration-focused implementation with operational cutover and recovery guidance.
 
