@@ -1,63 +1,41 @@
-<!-- Profile README for github.com/berkeleyo -->
-<div align="center">
-  
-# Hi, I'm Berkeley 👋
+# Berkeley O
 
-<!-- Badges Row -->
-![Profile Views](https://hits.sh/github.com/berkeleyo.svg?style=for-the-badge&label=Profile%20Views&color=blue&extraCount=2045)
-![Experience](https://img.shields.io/badge/Experience-6%2B%20years-1f6feb?style=for-the-badge&logo=github)
-![Lines of Code](https://img.shields.io/badge/Lines%20of%20Code-100k%2B-blue?style=for-the-badge)
+Cloud and infrastructure engineer focused on secure platform delivery, migration architecture, and automation across Azure, AWS, GCP, and Cloudflare.
 
-<!-- Tech stack badges -->
-<p align="center">
-<img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white">
-<img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=FF9900">
-<img src="https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white">
-<img src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white">
-<img src="https://img.shields.io/badge/Bicep-00B4FF?logo=microsoftazure">
-<img src="https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub%20Actions-181717?logo=githubactions&logoColor=white">
-<img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker">
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes">
-<img src="https://img.shields.io/badge/Microsoft%20Sentinel-003B57?logo=microsoft">
-<img src="https://img.shields.io/badge/Intune-0078D4?logo=microsoftintune">
-<img src="https://img.shields.io/badge/Fortinet-E60000?logo=fortinet">
-<img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana">
-<img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus">
-</p>
+I build implementation-first repositories: tested Python services, Terraform and Bicep infrastructure patterns, operational runbooks, and migration workflows with rollback and validation paths.
 
-</div>
+## Focus Areas
 
----
+- Infrastructure engineering: Terraform/Bicep design, network segmentation, ingress/egress controls, and environment hardening
+- Platform automation: Python control-plane services, API adapters, deterministic drift checks, and diagnostics
+- Cloud migrations: cutover planning, rollback design, and staged delivery for production risk reduction
+- Security engineering: least-privilege patterns, request/secret redaction, bounded diagnostics, and CI security gates
 
-I work on the infrastructure and automation behind complex production systems. Much of that work sits where networking, cloud infrastructure, security and software meet — across distributed, multi-vendor environments where changes need to be controlled, observable and repeatable.
+## Featured Repositories
 
-I'm interested in building practical tooling that makes these environments easier to operate: infrastructure validation, deployment pipelines, API integrations and increasingly AI-assisted workflows.
+- [multi-vendor-infrastructure-automation](https://github.com/berkeleyo/multi-vendor-infrastructure-automation)
+  Read-only multi-vendor infrastructure discovery, drift detection, and diagnostics (Python, FastAPI, tests, static checks).
+- [infrastructure-mcp-server](https://github.com/berkeleyo/infrastructure-mcp-server)
+  Secure MCP server exposing controlled infrastructure discovery and diagnostics for AI clients.
+- [production-cloud-network-platform](https://github.com/berkeleyo/production-cloud-network-platform)
+  Terraform reference architecture for Azure hub-and-spoke networking with tests and CI validation.
+- [logicapp-holiday-flow](https://github.com/berkeleyo/logicapp-holiday-flow)
+  Event-driven workflow delivery with infrastructure configuration and operational documentation.
+- [unifi-controller-cloud-migration](https://github.com/berkeleyo/unifi-controller-cloud-migration)
+  Migration-focused implementation with operational cutover and recovery guidance.
 
-This GitHub is where I develop and document independent implementations of those ideas.
+## Technical Scope Notes
 
-## Selected work
+- Public repositories include both runnable implementations and reference/lab architectures.
+- Where integrations are mocked or synthetic, that boundary is documented explicitly.
+- Cloudflare enterprise assessment tooling remains private.
 
-A few projects that reflect the problems I like working on. These are public reference implementations, not copies of employer or customer infrastructure.
+## Working Style
 
-| Project | What it explores |
-| --- | --- |
-| [Multi-Vendor Infrastructure Automation](https://github.com/berkeleyo/multi-vendor-infrastructure-automation) | Python-based AWS, Azure, Cloudflare and Palo Alto discovery, inventory normalisation, configuration validation and drift analysis. |
-| [Infrastructure MCP Server](https://github.com/berkeleyo/infrastructure-mcp-server) | Read-only MCP interface for infrastructure discovery, drift detection and controlled DNS, TLS and HTTP diagnostics. |
-| [Production Cloud Network Platform](https://github.com/berkeleyo/production-cloud-network-platform) | Azure hub-and-spoke networking, segmented workloads, WAF ingress and offline Terraform validation. |
-| [AKS GitOps](https://github.com/berkeleyo/azure-aks-gitops) | Kubernetes infrastructure, GitOps-driven configuration, environment promotion and operational runbooks. |
+- Validate before merge: tests, linting, type checks, and IaC validation where applicable
+- Keep delivery reversible: explicit rollback paths and runbooks
+- Prefer deterministic outputs over ad hoc scripting
 
-These are the current selections; I'll revisit them as I improve and expand the underlying projects.
+## Contact
 
-## Engineering interests
-
-**Infrastructure & architecture** — Multi-region cloud and hybrid environments, network design, secure connectivity, edge services and resilient systems.
-
-**Automation & delivery** — Infrastructure as code, CI/CD, reusable tooling, API integrations, validation and change management.
-
-**Security & operations** — Identity and privileged access, policy enforcement, observability, incident investigation and operational reliability.
-
-**What I'm exploring** — AI-assisted infrastructure operations, developer tooling and ways to make complex systems easier to understand and maintain.
-
-[All repositories](https://github.com/berkeleyo?tab=repositories)
+- GitHub: https://github.com/berkeleyo
