@@ -39,8 +39,8 @@ A few projects that reflect the problems I like working on. These include indepe
 | Project | What it explores |
 | --- | --- |
 | [Multi-Vendor Infrastructure Automation](https://github.com/berkeleyo/multi-vendor-infrastructure-automation) | Python-based AWS, Azure, Cloudflare and Palo Alto discovery, inventory normalisation, configuration validation and drift analysis. |
-| [Infrastructure MCP Server](https://github.com/berkeleyo/infrastructure-mcp-server) | Read-only MCP interface for infrastructure discovery, drift detection and controlled DNS, TLS and HTTP diagnostics. |
 | [Production Cloud Network Platform](https://github.com/berkeleyo/production-cloud-network-platform) | Azure hub-and-spoke networking, segmented workloads, WAF ingress and offline Terraform validation. |
+| [Infrastructure MCP Server](https://github.com/berkeleyo/infrastructure-mcp-server) | Read-only MCP interface for infrastructure discovery, drift detection and controlled DNS, TLS and HTTP diagnostics. |
 | [Azure Public IP Migration](https://github.com/berkeleyo/azure-public-ip-migration) | PowerShell tooling for Basic-to-Standard Public IP migration, dependency assessment and preflight checks. |
 | [Fortinet Azure SD-WAN + IPsec](https://github.com/berkeleyo/fortinet-azure-sdwan-ipsec) | Hybrid connectivity design, routing, IPsec and operational validation guidance. |
 | [UniFi Controller Cloud Migration](https://github.com/berkeleyo/unifi-controller-cloud-migration) | Cloud migration, secure application access, cutover and recovery workflows. |
