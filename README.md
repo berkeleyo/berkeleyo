@@ -26,11 +26,13 @@
 
 ---
 
-I work on the infrastructure and automation behind complex production systems. Much of that work sits where networking, cloud infrastructure, security and software meet — across distributed, multi-vendor environments where changes need to be controlled, observable and repeatable.
+I design and engineer enterprise cloud infrastructure, resilient networks, secure systems and intelligent automation.
 
-I'm interested in building practical tooling that makes these environments easier to operate: infrastructure validation, deployment pipelines, API integrations and increasingly AI-assisted workflows.
+My work spans AWS, Azure, Cloudflare and Palo Alto, with a focus on infrastructure architecture, operational reliability, systems integration and AI-assisted engineering.
 
-This GitHub is where I develop and document independent implementations of those ideas.
+This portfolio contains independently developed engineering projects and reference implementations.
+
+For specialist engineering contracts and consultancy enquiries, visit [Berrystock Solutions](https://berrystocksolutions.co.uk/).
 
 ## Selected work
 
@@ -41,6 +43,7 @@ A few projects that reflect the problems I like working on. These include indepe
 | [Multi-Vendor Infrastructure Automation](https://github.com/berkeleyo/multi-vendor-infrastructure-automation) | Python-based AWS, Azure, Cloudflare and Palo Alto discovery, inventory normalisation, configuration validation and drift analysis. |
 | [Production Cloud Network Platform](https://github.com/berkeleyo/production-cloud-network-platform) | Azure hub-and-spoke networking, segmented workloads, WAF ingress and offline Terraform validation. |
 | [Infrastructure MCP Server](https://github.com/berkeleyo/infrastructure-mcp-server) | Read-only MCP interface for infrastructure discovery, drift detection and controlled DNS, TLS and HTTP diagnostics. |
+| [Enterprise Integration Engine](https://github.com/berkeleyo/enterprise-integration-engine) | Reference implementation for governed infrastructure, knowledge and ITSM workflows, with approval gates and auditable evidence. |
 | [Azure Public IP Migration](https://github.com/berkeleyo/azure-public-ip-migration) | PowerShell tooling for Basic-to-Standard Public IP migration, dependency assessment and preflight checks. |
 | [Fortinet Azure SD-WAN + IPsec](https://github.com/berkeleyo/fortinet-azure-sdwan-ipsec) | Hybrid connectivity design, routing, IPsec and operational validation guidance. |
 | [UniFi Controller Cloud Migration](https://github.com/berkeleyo/unifi-controller-cloud-migration) | Cloud migration, secure application access, cutover and recovery workflows. |
