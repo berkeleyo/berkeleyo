@@ -32,6 +32,8 @@ This portfolio contains independently developed engineering projects and referen
 
 This profile links my public engineering work with [Berrystock Solutions](https://berrystocksolutions.co.uk/), the trading name of BERRYSTOCK ENTERPRISE SOLUTIONS LTD (UK company 14270026).
 
+For UK and US teams, [Berrystock's engineering evidence](https://berrystocksolutions.co.uk/engineering/) links tested local examples, including [A2A diagnostics](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/a2a), [OPA authorization](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/authorization), and [OpenTelemetry workflow tracing](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/observability). These are synthetic demonstrations, not customer deployments.
+
 **Commercial services:** [Cloud infrastructure](https://berrystocksolutions.co.uk/cloud-infrastructure/) · [Cloud networking](https://berrystocksolutions.co.uk/cloud-networking/) · [Cloudflare AI security](https://berrystocksolutions.co.uk/cloudflare-ai-security/) · [Enterprise MCP integration](https://berrystocksolutions.co.uk/mcp-integration/) · [Agentic infrastructure](https://berrystocksolutions.co.uk/agentic-infrastructure/)
 
 **Public profiles:** [LinkedIn](https://www.linkedin.com/in/berkeleyo) · [Berrystock Solutions on LinkedIn](https://www.linkedin.com/company/berrystocksolutions/) · [Companies House record](https://find-and-update.company-information.service.gov.uk/company/14270026)
