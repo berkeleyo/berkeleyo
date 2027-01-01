@@ -1,9 +1,9 @@
 <!-- Profile README for github.com/berkeleyo -->
 <div align="center">
 
-# Hi, I'm Berkeley 👋
+# Berkeley Orogodo
 
-![Profile Views](https://hits.sh/github.com/berkeleyo.svg?style=for-the-badge&label=Profile%20Views&color=blue&extraCount=2045)
+## Senior Cloud Network Engineer
 
 <p align="center">
 <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white">
@@ -32,7 +32,7 @@ My work spans AWS, Azure, Cloudflare and Palo Alto, with a focus on infrastructu
 
 This portfolio contains independently developed engineering projects and reference implementations.
 
-Recent examples include [A2A diagnostics](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/a2a), [OPA authorization](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/authorization), and [OpenTelemetry workflow tracing](https://github.com/berkeleyo/enterprise-integration-engine/tree/main/examples/observability). These are synthetic demonstrations, not customer deployments.
+Recent examples include [A2A diagnostics](https://github.com/berrystocksolutions/enterprise-integration-engine/tree/main/examples/a2a), [OPA authorization](https://github.com/berrystocksolutions/enterprise-integration-engine/tree/main/examples/authorization), and [OpenTelemetry workflow tracing](https://github.com/berrystocksolutions/enterprise-integration-engine/tree/main/examples/observability). These are synthetic demonstrations, not customer deployments.
 
 For specialist engineering contracts and consultancy enquiries, visit [Berrystock Solutions](https://berrystocksolutions.co.uk/).
 
@@ -42,10 +42,10 @@ A few projects that reflect the problems I like working on. These include indepe
 
 | Project | What it explores |
 | --- | --- |
-| [Multi-Vendor Infrastructure Automation](https://github.com/berkeleyo/multi-vendor-infrastructure-automation) | Python-based AWS, Azure, Cloudflare and Palo Alto discovery, inventory normalisation, configuration validation and drift analysis. |
+| [Multi-Vendor Infrastructure Automation](https://github.com/berrystocksolutions/multi-vendor-infrastructure-automation) | Python-based AWS, Azure, Cloudflare and Palo Alto discovery, inventory normalisation, configuration validation and drift analysis. |
 | [Production Cloud Network Platform](https://github.com/berkeleyo/production-cloud-network-platform) | Azure hub-and-spoke networking, segmented workloads, WAF ingress and offline Terraform validation. |
 | [Infrastructure MCP Server](https://github.com/berkeleyo/infrastructure-mcp-server) · [official MCP Registry listing](https://registry.modelcontextprotocol.io/v0/servers?version=latest&search=io.github.berkeleyo%2Finfrastructure-mcp-server) | Read-only MCP interface for infrastructure discovery, drift detection and controlled DNS, TLS and HTTP diagnostics. |
-| [Enterprise Integration Engine](https://github.com/berkeleyo/enterprise-integration-engine) | Reference implementation for governed infrastructure, knowledge and ITSM workflows, with approval gates and auditable evidence. |
+| [Enterprise Integration Engine](https://github.com/berrystocksolutions/enterprise-integration-engine) | Reference implementation for governed infrastructure, knowledge and ITSM workflows, with approval gates and auditable evidence. |
 | [Azure Public IP Migration](https://github.com/berkeleyo/azure-public-ip-migration) | PowerShell tooling for Basic-to-Standard Public IP migration, dependency assessment and preflight checks. |
 | [Fortinet Azure SD-WAN + IPsec](https://github.com/berkeleyo/fortinet-azure-sdwan-ipsec) | Hybrid connectivity design, routing, IPsec and operational validation guidance. |
 | [UniFi Controller Cloud Migration](https://github.com/berkeleyo/unifi-controller-cloud-migration) | Cloud migration, secure application access, cutover and recovery workflows. |
