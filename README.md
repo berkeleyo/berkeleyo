@@ -36,6 +36,8 @@ Recent examples include [A2A diagnostics](https://github.com/berrystocksolutions
 
 For specialist engineering contracts and consultancy enquiries, visit [Berrystock Solutions](https://berrystocksolutions.co.uk/).
 
+BERRYSTOCK ENTERPRISE SOLUTIONS LTD is the legal entity; Berrystock Solutions is the trading brand. Available for remote project, fractional and fixed-scope B2B engineering engagements.
+
 ## Selected work
 
 A few projects that reflect the problems I like working on. These include independent implementations and reference architectures, not copies of employer or customer infrastructure. Validation and deployment boundaries are documented in the individual repositories.
